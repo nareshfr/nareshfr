@@ -21,7 +21,8 @@ I'm a 3rd-year Information Science Engineering student and a professional video 
 - Machine Learning
 - Data Structures & Algorithms
 - Web Development
-
+- Game Dev
+  
 ## Let's Connect
 
 <p align="center">
